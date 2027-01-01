@@ -301,7 +301,7 @@ function FlowCanvas() {
           {/* Header Bar */}
           <div className="flex items-center justify-between pb-2 border-b border-slate-800">
             <h1 className="text-2xl font-bold text-indigo-400 tracking-wide flex items-center gap-2">
-              Routes<span className="text-white">.io</span>
+              Routes<span className="text-white">.io</span> /
             </h1>
 
             <div className="flex items-center gap-2">
